@@ -279,7 +279,7 @@ a {
     opacity: 0.8;
 }
 
-.service-card {
+/* .service-card {
     padding: 30px 24px;
     border: 1px solid #eee;
     border-radius: 15px;
@@ -290,7 +290,7 @@ a {
 .service-card:hover {
     transform: translateY(-6px);
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
-}
+} */
 
 .service-icon {
     width: 52px;
