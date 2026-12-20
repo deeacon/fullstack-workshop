@@ -1,0 +1,263 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #f4f6f8;
+    color: #222;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+/* ---------- Navigation ---------- */
+.nav {
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-item {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-item a:hover {
+    color: teal;
+}
+
+/* ---------- Top section (video + text) ---------- */
+.main-container {
+    padding: 40px 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.video-box {
+    width: 55%;
+    max-width: 600px;
+    background-color: teal;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.video-box video {
+    width: 100%;
+    display: block;
+}
+
+.text1 {
+    width: 40%;
+    max-width: 450px;
+    line-height: 1.7;
+}
+
+.text1 h1 {
+    margin-top: 0;
+}
+
+/* ---------- General sections ---------- */
+.section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.sub {
+    color: gray;
+    margin-bottom: 30px;
+}
+
+/* ---------- Cards ---------- */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    width: 220px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+    border: 1px solid #cccccc;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card p {
+    margin: 0;
+    color: #555;
+}
+
+.card-img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.tag {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 12px;
+    color: teal;
+    font-weight: 500;
+}
+
+/* ---------- Course at a glance ---------- */
+.glance-list {
+    list-style-position: inside;
+    padding: 0;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+/* ---------- Audio ---------- */
+.audio-box {
+    max-width: 500px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.audio-box audio {
+    width: 100%;
+}
+
+/* ---------- How it works (dark section) ---------- */
+.dark {
+    background: #222;
+    color: white;
+}
+
+.card2 {
+    width: 220px;
+    padding: 20px;
+    border: 1px solid white;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.card2 h3 {
+    margin-top: 0;
+}
+
+.card2 p {
+    margin: 0;
+    color: #ccc;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    text-align: center;
+    padding: 40px 5%;
+}
+
+.copyright {
+    font-size: 14px;
+    color: #666;
+}
+
+/* ---------- Tablet and small screens ---------- */
+@media (max-width: 1024px) {
+    .nav {
+        padding: 10px 2%;
+        flex-wrap: wrap;
+    }
+
+    .nav-item {
+        gap: 8px;
+        font-size: 11px;
+    }
+
+    .main-container {
+        flex-direction: column-reverse;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .video-box {
+        width: 45%;
+    }
+
+    .text1 {
+        width: 90%;
+        font-size: 12px;
+        line-height: 1.2;
+        text-align: right;
+    }
+
+    .section {
+        padding: 25px 2%;
+    }
+
+    /* height removed so the image + text always fit inside the card */
+    .card, .card2 {
+        width: 46%;
+        padding: 10px;
+        font-size: 11px;
+    }
+
+    .audio-box {
+        width: 60%;
+        padding: 5px;
+    }
+}
+
+/* ---------- Forms (add / edit / delete pages) ---------- */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 480px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+input, select, textarea, button {
+    padding: 8px 10px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button {
+    background: teal;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.errors {
+    max-width: 480px;
+    margin: 0 auto 20px;
+    padding: 10px 10px 10px 30px;
+    background: #fdecea;
+    color: #b00020;
+    border-radius: 6px;
+    text-align: left;
+}
